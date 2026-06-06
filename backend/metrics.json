@@ -1,0 +1,14 @@
+[
+    {
+        "query": "Average marks by course",
+        "latency": 89.58178067207336,
+        "corrected": false,
+        "success": false
+    },
+    {
+        "query": "Average marks by course",
+        "latency": 133.07411313056946,
+        "corrected": false,
+        "success": false
+    }
+]

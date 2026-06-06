@@ -1,0 +1,4 @@
+order_id,customer,product,amount
+1,John,Laptop,70000
+2,Alice,Phone,40000
+3,Bob,Tablet,25000
